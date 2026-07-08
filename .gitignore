@@ -1,0 +1,18 @@
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 其他常见忽略文件
+.idea/
+.vscode/
+*.log
+
+data/
+models/
+results/
